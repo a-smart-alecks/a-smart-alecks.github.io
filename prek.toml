@@ -13,3 +13,21 @@ hooks = [
     { id = "mixed-line-ending" },
     { id = "trailing-whitespace" },
 ]
+
+[[repos]]
+repo = "https://github.com/codespell-project/codespell"
+rev = "v2.4.3"
+hooks = [{ id = "codespell" }]
+
+[[repos]]
+repo = "https://github.com/JoC0de/pre-commit-prettier"
+rev = "v3.10.1"
+hooks = [{ id = "prettier", types_or = ["javascript", "css", "scss"] }]
+
+[[repos]]
+repo = "https://github.com/djlint/djLint"
+rev = "v1.50.4"
+hooks = [
+  { id = "djlint-reformat", types = ["html"], files = "templates/" },
+  { id = "djlint", types = ["html"], files = "templates/" }
+]
